@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "metric_rows": 40,
+  "paired_rows": 30,
+  "primary_cluster_interval_recomputed": true,
+  "initial_flag_correction_retained": "results/analysis-initial.json"
+}

@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "seed": 11,
+      "states": 17958,
+      "episodes": 14400
+    },
+    {
+      "seed": 23,
+      "states": 18211,
+      "episodes": 14400
+    },
+    {
+      "seed": 37,
+      "states": 18067,
+      "episodes": 14400
+    },
+    {
+      "seed": 51,
+      "states": 18018,
+      "episodes": 14400
+    },
+    {
+      "seed": 71,
+      "states": 18092,
+      "episodes": 14400
+    }
+  ],
+  "full_retraining_not_claimed": true
+}

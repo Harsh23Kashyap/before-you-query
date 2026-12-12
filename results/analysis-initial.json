@@ -1,0 +1,1071 @@
+{
+  "metrics": [
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 752,
+      "accuracy": 0.4177777777777778,
+      "budget_violations": 1423,
+      "mean_cost": 4.790555555555556,
+      "mean_features": 3.8266666666666667,
+      "max_overshoot": 1,
+      "per_seed_accuracy": [
+        0.39166666666666666,
+        0.4444444444444444,
+        0.41944444444444445,
+        0.4111111111111111,
+        0.4222222222222222
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 589,
+      "accuracy": 0.32722222222222225,
+      "budget_violations": 0,
+      "mean_cost": 3.2094444444444443,
+      "mean_features": 3.036111111111111,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.3111111111111111,
+        0.3388888888888889,
+        0.3388888888888889,
+        0.3388888888888889,
+        0.30833333333333335
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 607,
+      "accuracy": 0.3372222222222222,
+      "budget_violations": 0,
+      "mean_cost": 4.0,
+      "mean_features": 3.8266666666666667,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.3333333333333333,
+        0.3472222222222222,
+        0.3527777777777778,
+        0.35,
+        0.30277777777777776
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 575,
+      "accuracy": 0.3194444444444444,
+      "budget_violations": 0,
+      "mean_cost": 4.0,
+      "mean_features": 4.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.3138888888888889,
+        0.3277777777777778,
+        0.30833333333333335,
+        0.3416666666666667,
+        0.3055555555555556
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 909,
+      "accuracy": 0.505,
+      "budget_violations": 262,
+      "mean_cost": 8.14611111111111,
+      "mean_features": 5.999444444444444,
+      "max_overshoot": 2,
+      "per_seed_accuracy": [
+        0.5166666666666667,
+        0.5361111111111111,
+        0.4777777777777778,
+        0.4888888888888889,
+        0.5055555555555555
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 905,
+      "accuracy": 0.5027777777777778,
+      "budget_violations": 0,
+      "mean_cost": 7.851111111111111,
+      "mean_features": 5.853888888888889,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.5194444444444445,
+        0.5305555555555556,
+        0.4777777777777778,
+        0.4888888888888889,
+        0.49722222222222223
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 897,
+      "accuracy": 0.49833333333333335,
+      "budget_violations": 0,
+      "mean_cost": 8.0,
+      "mean_features": 5.999444444444444,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.5194444444444445,
+        0.5222222222222223,
+        0.475,
+        0.4888888888888889,
+        0.4861111111111111
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 813,
+      "accuracy": 0.45166666666666666,
+      "budget_violations": 0,
+      "mean_cost": 8.0,
+      "mean_features": 6.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.44722222222222224,
+        0.46111111111111114,
+        0.44166666666666665,
+        0.43333333333333335,
+        0.475
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1171,
+      "accuracy": 0.6505555555555556,
+      "budget_violations": 1173,
+      "mean_cost": 12.664444444444445,
+      "mean_features": 7.953888888888889,
+      "max_overshoot": 2,
+      "per_seed_accuracy": [
+        0.6388888888888888,
+        0.6916666666666667,
+        0.5916666666666667,
+        0.6722222222222223,
+        0.6583333333333333
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1017,
+      "accuracy": 0.565,
+      "budget_violations": 0,
+      "mean_cost": 10.802777777777777,
+      "mean_features": 7.302222222222222,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6027777777777777,
+        0.5583333333333333,
+        0.5194444444444445,
+        0.575,
+        0.5694444444444444
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1044,
+      "accuracy": 0.58,
+      "budget_violations": 0,
+      "mean_cost": 11.895555555555555,
+      "mean_features": 7.849444444444444,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6027777777777777,
+        0.5916666666666667,
+        0.5555555555555556,
+        0.5777777777777777,
+        0.5722222222222222
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1009,
+      "accuracy": 0.5605555555555556,
+      "budget_violations": 0,
+      "mean_cost": 12.0,
+      "mean_features": 8.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.5888888888888889,
+        0.5694444444444444,
+        0.5416666666666666,
+        0.5416666666666666,
+        0.5611111111111111
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1297,
+      "accuracy": 0.7205555555555555,
+      "budget_violations": 1615,
+      "mean_cost": 17.79111111111111,
+      "mean_features": 9.88888888888889,
+      "max_overshoot": 3,
+      "per_seed_accuracy": [
+        0.7194444444444444,
+        0.7361111111111112,
+        0.7083333333333334,
+        0.7277777777777777,
+        0.7111111111111111
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1257,
+      "accuracy": 0.6983333333333334,
+      "budget_violations": 0,
+      "mean_cost": 15.095,
+      "mean_features": 8.991666666666667,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7222222222222222,
+        0.7111111111111111,
+        0.6694444444444444,
+        0.7055555555555556,
+        0.6833333333333333
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1257,
+      "accuracy": 0.6983333333333334,
+      "budget_violations": 0,
+      "mean_cost": 15.108888888888888,
+      "mean_features": 8.998888888888889,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7222222222222222,
+        0.7111111111111111,
+        0.6694444444444444,
+        0.7055555555555556,
+        0.6833333333333333
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1120,
+      "accuracy": 0.6222222222222222,
+      "budget_violations": 0,
+      "mean_cost": 15.0,
+      "mean_features": 9.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6194444444444445,
+        0.6055555555555555,
+        0.6305555555555555,
+        0.6138888888888889,
+        0.6416666666666667
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1335,
+      "accuracy": 0.7416666666666667,
+      "budget_violations": 1790,
+      "mean_cost": 21.093333333333334,
+      "mean_features": 10.994444444444444,
+      "max_overshoot": 3,
+      "per_seed_accuracy": [
+        0.7583333333333333,
+        0.7333333333333333,
+        0.7444444444444445,
+        0.7305555555555555,
+        0.7416666666666667
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1302,
+      "accuracy": 0.7233333333333334,
+      "budget_violations": 0,
+      "mean_cost": 18.041666666666668,
+      "mean_features": 10.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7194444444444444,
+        0.7361111111111112,
+        0.7111111111111111,
+        0.7416666666666667,
+        0.7083333333333334
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1302,
+      "accuracy": 0.7233333333333334,
+      "budget_violations": 0,
+      "mean_cost": 18.041666666666668,
+      "mean_features": 10.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7194444444444444,
+        0.7361111111111112,
+        0.7111111111111111,
+        0.7416666666666667,
+        0.7083333333333334
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1224,
+      "accuracy": 0.68,
+      "budget_violations": 0,
+      "mean_cost": 18.0,
+      "mean_features": 10.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6805555555555556,
+        0.675,
+        0.6777777777777778,
+        0.675,
+        0.6916666666666667
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1120,
+      "accuracy": 0.6222222222222222,
+      "budget_violations": 0,
+      "mean_cost": 4.0,
+      "mean_features": 4.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6138888888888889,
+        0.6388888888888888,
+        0.6111111111111112,
+        0.6361111111111111,
+        0.6111111111111112
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1120,
+      "accuracy": 0.6222222222222222,
+      "budget_violations": 0,
+      "mean_cost": 4.0,
+      "mean_features": 4.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6138888888888889,
+        0.6388888888888888,
+        0.6111111111111112,
+        0.6361111111111111,
+        0.6111111111111112
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1120,
+      "accuracy": 0.6222222222222222,
+      "budget_violations": 0,
+      "mean_cost": 4.0,
+      "mean_features": 4.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6138888888888889,
+        0.6388888888888888,
+        0.6111111111111112,
+        0.6361111111111111,
+        0.6111111111111112
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 660,
+      "accuracy": 0.36666666666666664,
+      "budget_violations": 0,
+      "mean_cost": 4.0,
+      "mean_features": 4.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.37222222222222223,
+        0.3416666666666667,
+        0.3527777777777778,
+        0.36944444444444446,
+        0.3972222222222222
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1402,
+      "accuracy": 0.7788888888888889,
+      "budget_violations": 0,
+      "mean_cost": 8.0,
+      "mean_features": 8.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7805555555555556,
+        0.7527777777777778,
+        0.8,
+        0.7638888888888888,
+        0.7972222222222223
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1402,
+      "accuracy": 0.7788888888888889,
+      "budget_violations": 0,
+      "mean_cost": 8.0,
+      "mean_features": 8.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7805555555555556,
+        0.7527777777777778,
+        0.8,
+        0.7638888888888888,
+        0.7972222222222223
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1402,
+      "accuracy": 0.7788888888888889,
+      "budget_violations": 0,
+      "mean_cost": 8.0,
+      "mean_features": 8.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7805555555555556,
+        0.7527777777777778,
+        0.8,
+        0.7638888888888888,
+        0.7972222222222223
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1135,
+      "accuracy": 0.6305555555555555,
+      "budget_violations": 0,
+      "mean_cost": 8.0,
+      "mean_features": 8.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.6388888888888888,
+        0.6416666666666667,
+        0.6055555555555555,
+        0.625,
+        0.6416666666666667
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1475,
+      "accuracy": 0.8194444444444444,
+      "budget_violations": 0,
+      "mean_cost": 12.0,
+      "mean_features": 12.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8416666666666667,
+        0.7972222222222223,
+        0.8277777777777777,
+        0.8083333333333333,
+        0.8222222222222222
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1475,
+      "accuracy": 0.8194444444444444,
+      "budget_violations": 0,
+      "mean_cost": 12.0,
+      "mean_features": 12.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8416666666666667,
+        0.7972222222222223,
+        0.8277777777777777,
+        0.8083333333333333,
+        0.8222222222222222
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1475,
+      "accuracy": 0.8194444444444444,
+      "budget_violations": 0,
+      "mean_cost": 12.0,
+      "mean_features": 12.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8416666666666667,
+        0.7972222222222223,
+        0.8277777777777777,
+        0.8083333333333333,
+        0.8222222222222222
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1392,
+      "accuracy": 0.7733333333333333,
+      "budget_violations": 0,
+      "mean_cost": 12.0,
+      "mean_features": 12.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.7777777777777778,
+        0.7583333333333333,
+        0.775,
+        0.7694444444444445,
+        0.7861111111111111
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "arm": "postcheck",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "arm": "reject-stop",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "arm": "affordable",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "arm": "cheapest",
+      "n": 1800,
+      "correct": 1466,
+      "accuracy": 0.8144444444444444,
+      "budget_violations": 0,
+      "mean_cost": 16.0,
+      "mean_features": 16.0,
+      "max_overshoot": 0,
+      "per_seed_accuracy": [
+        0.8194444444444444,
+        0.8,
+        0.8277777777777777,
+        0.8194444444444444,
+        0.8055555555555556
+      ]
+    }
+  ],
+  "paired": [
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 36,
+      "losses": 18,
+      "accuracy_delta_pp": 1.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 43,
+      "losses": 11,
+      "accuracy_delta_pp": 1.7777777777777777,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 4,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 72,
+      "losses": 217,
+      "accuracy_delta_pp": -8.055555555555555,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 3,
+      "losses": 11,
+      "accuracy_delta_pp": -0.4444444444444444,
+      "postcheck_cost_valid_comparison": true,
+      "paired_test_sample_cluster_bootstrap_95pct_pp": [
+        -0.8888888888888888,
+        -0.1111111111111111
+      ]
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 276,
+      "losses": 192,
+      "accuracy_delta_pp": 4.666666666666668,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 8,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 18,
+      "losses": 30,
+      "accuracy_delta_pp": -0.6666666666666666,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 73,
+      "losses": 46,
+      "accuracy_delta_pp": 1.5000000000000002,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 63,
+      "losses": 28,
+      "accuracy_delta_pp": 1.9444444444444449,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 12,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 74,
+      "losses": 201,
+      "accuracy_delta_pp": -7.055555555555555,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 245,
+      "losses": 108,
+      "accuracy_delta_pp": 7.61111111111111,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 16,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 74,
+      "losses": 114,
+      "accuracy_delta_pp": -2.2222222222222223,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 161,
+      "losses": 83,
+      "accuracy_delta_pp": 4.333333333333334,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "heterogeneous",
+      "budget": 20,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 52,
+      "losses": 85,
+      "accuracy_delta_pp": -1.8333333333333333,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 665,
+      "losses": 205,
+      "accuracy_delta_pp": 25.555555555555554,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 4,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 413,
+      "losses": 146,
+      "accuracy_delta_pp": 14.833333333333332,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 8,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 163,
+      "losses": 80,
+      "accuracy_delta_pp": 4.611111111111111,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 12,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 16,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": false
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "candidate": "affordable",
+      "control": "reject-stop",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "candidate": "affordable",
+      "control": "cheapest",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": true
+    },
+    {
+      "scenario": "uniform",
+      "budget": 20,
+      "candidate": "affordable",
+      "control": "postcheck",
+      "fixes": 0,
+      "losses": 0,
+      "accuracy_delta_pp": 0.0,
+      "postcheck_cost_valid_comparison": false
+    }
+  ],
+  "uncertainty": "Primary test-sample cluster bootstrap; fixed five training seeds and random split, not writer/seed population uncertainty"
+}

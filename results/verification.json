@@ -1,0 +1,10 @@
+{
+  "passed": true,
+  "episodes": 72000,
+  "saved_states": 90346,
+  "train": 1077,
+  "validation": 360,
+  "test": 360,
+  "uniform_control": "all three learned-policy trajectories/predictions/costs exactly equal at every registered integer budget",
+  "scope": "All saved states and trajectories; model forward replay is separate; no original benchmark reproduction"
+}

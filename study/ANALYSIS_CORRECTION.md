@@ -1,0 +1,3 @@
+# Retained analysis correction
+
+The first summary is retained as results/analysis-initial.json. Manual review found that its postcheck_cost_valid_comparison flag was false for every postcheck contrast, including the uniform-cost negative control where no overspending occurred. The analysis flag now checks the recorded control costs at the relevant scenario/budget. No checkpoint, first result, training input, policy, prediction, probability, metric or bootstrap calculation changed. The registered protocol and runner are unchanged. This is an analysis-label correction, not a new experiment or outcome-driven tuning.
