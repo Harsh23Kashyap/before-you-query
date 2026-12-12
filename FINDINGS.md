@@ -51,4 +51,4 @@ Data attribution: E.Alpaydin and C.Kaynak(1998), Optical Recognition of Handwrit
 
 ## Application status
 
-Research and independent validation are complete. Public repository and website are pending. The planned Before You Query desk will replay actual masked-feature acquisition, show predictions and budget overshoot, expose every registered policy/budget/seed, and export an evidence-bound review. The display must distinguish pooled model observations from the original reference image; it must not imply that a queried mean reveals the four underlying pixels. No emails were sent or Gmail used.
+Research and independent validation are complete. Before You Query replays actual masked-feature acquisition, shows predictions and budget overshoot, exposes every registered policy/budget/seed, and exports an evidence-bound review. Publication and hosted verification are recorded separately. The display must distinguish pooled model observations from the original reference image; it must not imply that a queried mean reveals the four underlying pixels. No emails were sent or Gmail used.

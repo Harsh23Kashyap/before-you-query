@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Recorded digit feature acquisition under strict budgets: inspect predictions, overspending and the accuracy trade-off."
+    />
+    <title>Before You Query — acquisition under a hard cap</title>
+    <link rel="stylesheet" href="style.css" />
+    <script type="module" src="app.mjs"></script>
+  </head>
+  <body>
+    <a class="skip" href="#desk">Skip to acquisition replay</a>
+    <header>
+      <a class="brand" href="#"
+        ><svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true">
+          <path
+            d="M4 4h9v9H4zM19 4h9v9h-9zM4 19h9v9H4zM19 19h9v9h-9z"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+          /></svg
+        >BEFORE YOU QUERY</a
+      >
+      <nav aria-label="Page">
+        <a href="#desk">Replay</a><a href="#results">Results</a
+        ><a href="https://github.com/Harsh23Kashyap/before-you-query"
+          >Code & evidence ↗</a
+        >
+      </nav>
+      <div class="preferences">
+        <button id="theme">Dark view</button
+        ><label
+          >Text
+          <select id="scale">
+            <option value="1">100%</option>
+            <option value="1.2">120%</option>
+            <option value="1.5">150%</option>
+          </select></label
+        >
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div>
+          <p class="eyebrow">
+            Cost-sensitive feature acquisition / a held-out digit study
+          </p>
+          <h1>Pay attention<br />to what you<br /><span>pay for.</span></h1>
+          <p class="lead">
+            A hard cap belongs before the next query. But keeping the cap does
+            not guarantee a better prediction.
+          </p>
+          <a class="primary cta" href="#desk"
+            >Follow an acquisition <span aria-hidden="true">↘</span></a
+          >
+        </div>
+        <aside class="finding">
+          <p class="eyebrow">The registered primary result</p>
+          <div class="headline-number">−0.44<span>pp</span></div>
+          <p>
+            Accuracy change: best affordable query versus rejecting an
+            unaffordable top query and stopping.
+          </p>
+          <p class="small">
+            Budget 8 · authored unequal costs · 5 seeds × 360 held-out digits.
+            Both policies stay within budget. The filter did not improve primary
+            accuracy.
+          </p>
+          <p class="interval">
+            Paired test-sample interval: −0.89 to −0.11 pp.
+          </p>
+          <p class="small">
+            Fixed split and seeds; not writer or training-seed population
+            uncertainty.
+          </p>
+        </aside>
+      </section>
+      <section id="desk" aria-labelledby="desk-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">01 / Replay an actual held-out case</p>
+            <h2 id="desk-title">What did the next query buy?</h2>
+          </div>
+          <p role="status" id="load">Loading study index…</p>
+        </div>
+        <div class="configuration">
+          <label
+            >Sample
+            <select id="sample"></select></label
+          ><label
+            >Training seed
+            <select id="seed">
+              <option>11</option>
+              <option>23</option>
+              <option>37</option>
+              <option>51</option>
+              <option>71</option>
+            </select></label
+          ><label
+            >Cost schedule
+            <select id="scenario">
+              <option value="heterogeneous">Unequal: 1–4 units</option>
+              <option value="uniform">Equal: 1 unit</option>
+            </select></label
+          ><label
+            >Budget
+            <select id="budget">
+              <option>4</option>
+              <option selected>8</option>
+              <option>12</option>
+              <option>16</option>
+              <option>20</option>
+            </select></label
+          >
+        </div>
+        <div class="examples" role="group" aria-label="Illustrative cases">
+          <span>Inspect an example</span
+          ><button data-example="overspend">Overspending</button
+          ><button data-example="regression">Filter loses a prediction</button
+          ><button data-example="fix">Filter fixes a prediction</button>
+          <p>
+            First matching sample index, then training seed, at unequal costs /
+            budget 8. Examples were selected after the study.
+          </p>
+        </div>
+        <div class="policy-row">
+          <div role="group" aria-label="Acquisition policy" class="policies">
+            <button data-arm="affordable" aria-pressed="true">
+              Best affordable</button
+            ><button data-arm="reject-stop" aria-pressed="false">
+              Reject & stop</button
+            ><button data-arm="postcheck" aria-pressed="false">
+              Check after buying</button
+            ><button data-arm="cheapest" aria-pressed="false">
+              Cheapest first
+            </button>
+          </div>
+          <label
+            >Compare final result with
+            <select id="control">
+              <option value="reject-stop">Reject & stop</option>
+              <option value="affordable">Best affordable</option>
+              <option value="postcheck">Check after buying</option>
+              <option value="cheapest">Cheapest first</option>
+            </select></label
+          >
+        </div>
+        <div class="workbench">
+          <div class="observation">
+            <div class="row">
+              <h3>The model’s observations</h3>
+              <span id="truth"></span>
+            </div>
+            <svg
+              id="grid"
+              viewBox="0 0 440 440"
+              role="img"
+              aria-labelledby="grid-title grid-desc"
+            >
+              <title id="grid-title">Acquired pooled digit features</title>
+              <desc id="grid-desc"></desc>
+              <g id="cells"></g>
+            </svg>
+            <p class="small">
+              Each cell is one mean of a 2×2 pixel block. Unknown cells stay
+              hidden. Buying a mean does not reveal the four original pixels.
+            </p>
+            <div id="meter" role="img" aria-label="Acquisition cost">
+              <div id="meter-fill"></div>
+              <span id="cap-line"></span>
+            </div>
+            <p id="cost-label"></p>
+            <p id="cap-status" role="status"></p>
+          </div>
+          <div class="prediction">
+            <p class="eyebrow">Recorded model output</p>
+            <div class="prediction-number" id="prediction">—</div>
+            <p id="confidence"></p>
+            <div
+              id="probabilities"
+              role="img"
+              aria-label="Class probabilities"
+            ></div>
+            <div class="controls">
+              <button id="previous">Previous query</button
+              ><button id="next">Next query</button
+              ><button id="play">Play replay</button
+              ><button id="reset">Start over</button>
+            </div>
+            <label
+              >Acquisition step
+              <select id="step"></select
+            ></label>
+            <p id="step-status" role="status"></p>
+            <p class="small">
+              Finite playback of saved MC-dropout predictions. No model runs in
+              this browser.
+            </p>
+          </div>
+        </div>
+        <div class="comparison">
+          <h3>Final results for this sample</h3>
+          <div id="comparison"></div>
+          <p id="policy-explanation"></p>
+        </div>
+        <details class="query-details">
+          <summary>Inspect the next-query scores and affordability</summary>
+          <p>
+            Scores are the saved mean Q output divided by the authored
+            acquisition cost. Unknown features only. The filter removes
+            unaffordable candidates; reject-and-stop does not substitute a
+            lower-ranked query.
+          </p>
+          <div
+            class="table-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Next-query scores"
+          >
+            <table>
+              <thead>
+                <tr>
+                  <th>Feature</th>
+                  <th>Cost</th>
+                  <th>Q / cost</th>
+                  <th>Fits remaining budget?</th>
+                </tr>
+              </thead>
+              <tbody id="scores"></tbody>
+            </table>
+          </div>
+        </details>
+        <div class="review">
+          <label for="note">Your review</label
+          ><textarea
+            id="note"
+            rows="3"
+            placeholder="Does this policy use the remaining budget well? What should be tested next?"
+          ></textarea>
+          <div class="row">
+            <div>
+              <button id="save">Save locally</button
+              ><button id="clear">Clear</button
+              ><button id="undo" disabled>Undo clear</button
+              ><button id="edit">Edit rationale</button>
+            </div>
+            <button id="export" class="primary" disabled>Export review</button>
+          </div>
+          <p id="note-status" role="status"></p>
+        </div>
+      </section>
+      <section id="results" class="results" aria-labelledby="results-title">
+        <div>
+          <p class="eyebrow">02 / All 1,800 paired evaluations per budget</p>
+          <h2 id="results-title">A valid spend is only half the result.</h2>
+          <p>
+            The curves compare the four recorded policies under your selected
+            cost schedule. They pool the five fixed training seeds. Postcheck
+            accuracy is not a fair strict-budget comparison whenever that policy
+            overspends.
+          </p>
+          <p id="primary-note">
+            At the registered primary budget 8 with unequal costs, the filter
+            has 3 fixes and 11 losses versus reject-and-stop. Its accuracy
+            difference is −0.44 pp.
+          </p>
+          <p class="warning">
+            Authored costs are not money or measured runtime. These results do
+            not establish medical or production performance.
+          </p>
+        </div>
+        <div>
+          <svg
+            id="curve"
+            viewBox="0 0 760 390"
+            role="img"
+            aria-labelledby="curve-title curve-desc"
+          >
+            <title id="curve-title">
+              Accuracy at registered acquisition budgets
+            </title>
+            <desc id="curve-desc"></desc>
+          </svg>
+          <div id="curve-legend" class="legend"></div>
+          <div
+            class="table-scroll"
+            tabindex="0"
+            role="region"
+            aria-label="Aggregate policy metrics"
+          >
+            <table>
+              <thead>
+                <tr>
+                  <th>Policy</th>
+                  <th>Correct</th>
+                  <th>Accuracy</th>
+                  <th>Violations</th>
+                  <th>Mean cost</th>
+                </tr>
+              </thead>
+              <tbody id="aggregate"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+      <details id="methods" class="methods">
+        <summary>Study, source code and limits</summary>
+        <h2>A small real-data adaptation.</h2>
+        <p>
+          Source: Kachuee, Goldstein, Karkkainen, Darabi and Sarrafzadeh,
+          <a href="https://arxiv.org/abs/1901.00243v2"
+            >Opportunistic Learning: Budgeted Cost-Sensitive Learning from Data
+            Streams</a
+          >, ICLR 2019. The released P/Q class and reward-function bodies are
+          unchanged. This study uses its own offline masked-minibatch training
+          loop, 16 pooled features and smaller networks. It does not reproduce
+          the paper’s online stream/replay training, datasets or accuracy.
+        </p>
+        <p>
+          Paper Algorithm 1 acquires a feature before checking whether the total
+          cost reaches the budget. Our postcheck arm follows that ordering. The
+          released notebook instead records full acquisition trajectories; we do
+          not claim a demonstrated bug in its reported curves. The affordability
+          check is a practical engineering extension, not a novel acquisition
+          algorithm.
+        </p>
+        <p>
+          The new split has 1,077 training, 360 unused validation and 360
+          held-out test samples. Normalization uses training data only. Five
+          registered seeds, two cost schedules and five budgets produce 72,000
+          evaluations and 90,346 cached states. Independent checks cover all
+          decisions, costs and predictions; checkpoint-based replay matches all
+          five runs. Full retraining byte identity is not claimed.
+        </p>
+        <p>
+          Data: E. Alpaydin and C. Kaynak (1998),
+          <a href="https://doi.org/10.24432/C50P49"
+            >UCI Optical Recognition of Handwritten Digits</a
+          >, CC BY 4.0. The sklearn-bundled subset is randomly resplit here;
+          writer separation is unavailable. Pooling, split and cost schedules
+          are authored adaptations. Source code retains Mohammad Kachuee’s MIT
+          notice.
+          <a
+            href="https://github.com/Harsh23Kashyap/before-you-query/blob/main/FINDINGS.md"
+            >Full findings, protocol, checks and retained analysis correction
+            ↗</a
+          >.
+        </p>
+      </details>
+    </main>
+    <footer>
+      <span>Harsh Kashyap</span
+      ><span
+        >Independent research study. No affiliation or endorsement
+        implied.</span
+      ><a href="https://github.com/Harsh23Kashyap/before-you-query"
+        >Repository ↗</a
+      >
+    </footer>
+    <dialog id="editor">
+      <form method="dialog">
+        <h2>Review rationale</h2>
+        <label for="draft">Your rationale</label
+        ><textarea id="draft" rows="7"></textarea>
+        <div class="row">
+          <button value="cancel">Cancel</button
+          ><button id="apply-note" value="apply">Apply</button>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
