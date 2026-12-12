@@ -1,0 +1,13 @@
+{
+  "dataset": "sklearn1.5.2 load_digits; UCI Optical Recognition of Handwritten Digits",
+  "doi": "10.24432/C50P49",
+  "license": "CC BY4.0",
+  "attribution": "E.Alpaydin and C.Kaynak1998",
+  "source_url": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+  "train": 1077,
+  "validation": 360,
+  "test": 360,
+  "raw_sha256": "f6d9e39f37dc45d327f6db33428ee58970ccceabb2535a5c179de35886b70443",
+  "split_sha256": "9d2759add3bfb344517a7a53a0ebdd07e6df87f91f31d039203935ce31874f57",
+  "cohort_sha256": "42022fbc228b239b71a02426116093a7db9c8150b83d1fe95659941b15bc7f54"
+}

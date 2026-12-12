@@ -1,0 +1,14 @@
+{
+  "study/PROTOCOL.md": "d52f0331490d96931c983c3306813e9b59edd31e3d38d15cef06f14b97cd52d5",
+  "study/intake.json": "326491f97a53ad954c9e5181dede6aee5fc5c1ee1be1a1e73231327c1168807e",
+  "study/data.py": "217dc90f85c17cd7086545bcaa5816abf2825366f4b945c2f2d09ce83aa5f0b7",
+  "study/policy.py": "46757dc3b23cbcd9568b25b65648006ba768d9234848b7222b022f6964539d8a",
+  "study/runner.py": "605b81661f77e67d3a3dbc333e3a889339c71fd4e413fe2e44403f4e223d2fe7",
+  "study/controls.py": "95638bf4ac65deb6546497cdca13fd68af29e65afeedc6dd5a80c36427ce78a7",
+  "vendor/dpqn.py": "36e5141a7d169c21183605c4b0a412d1d1b8f422865873d48900788be0bebcd0",
+  "vendor/LICENSE": "c306cff759a15939dad15164657846efc08be34da159a3fef1ee6a7d8c455bd8",
+  "requirements.txt": "d8bebf9d1fb7ec1fcab80ded33a3e5eb00b8441f352c0e8ead8a25f4b0dddbab",
+  "data/cohort.npz": "42022fbc228b239b71a02426116093a7db9c8150b83d1fe95659941b15bc7f54",
+  "data/manifest.json": "fc9ab2737749ffe8cc84ac9de2b1dd483dee52b8050b9be82b4103b8208e8658",
+  "results/preflight-controls.json": "8f2a85c14fef3f8912a459e01ed5c7ac7397d345cbf87b99d7871851037e65f6"
+}
