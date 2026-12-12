@@ -1,0 +1,18 @@
+{
+  "paper": "https://arxiv.org/abs/1901.00243v2",
+  "paper_sha256": "4cc9ff9089ee1001c6191050bf22b0f91d64fa5a736b5974a54cadc90fc0f99d",
+  "paper_pages": 12,
+  "paper_lines_read": 790,
+  "paper_read_to_eof": true,
+  "source": "https://github.com/mkachuee/Opportunistic",
+  "source_commit": "04edd60cdfc56a6490bfa7634f7bb2282c6d6035",
+  "notebook_sha256": "ebeffe545ab5402efd315cf0314a774e11193a25ce23c44806900efbd4359f6e",
+  "notebook_source_lines_read": 868,
+  "vendored_bodies": [
+    "DPQN",
+    "calc_reward"
+  ],
+  "source_license": "MIT, Mohammad Kachuee2019",
+  "openreview_direct_pdf": "HTTP403; arXivv2 source used instead",
+  "M2M_DC": "abstract/artifact-intake only, not fully read or run"
+}
